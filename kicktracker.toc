@@ -1,0 +1,8 @@
+## Interface: 11507
+## Title: KickTracker
+## Notes: Tracks interrupts for your group/raid in Classic Era
+## Author: You
+## Version: 1.0
+## SavedVariables: KickTrackerDB
+
+kicktracker.lua
